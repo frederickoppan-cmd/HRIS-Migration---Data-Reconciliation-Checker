@@ -1,0 +1,49 @@
+EmployeeID,FullName,Department,ManagerID,EmploymentStatus,StartDate
+E035,Paul Wright,Marketing,E034,On Leave,2024-08-26
+E010,Elizabeth Martinez,Finance,E003,Terminated,2016-02-23
+E044,Amanda Baker,Sales,E032,Active,2019-01-26
+E028,Margaret Ramirez,Marketing,E005,Active,2017-10-07
+E006,Patricia Jones,Sales,E002,On Leave,2017-03-25
+E014,Susan Wilson,Marketing,E009,On Leave,2021-12-08
+E007,Robert Miller,IT,E006,Active,2020-01-14
+E012,Jennifer Lopez,Marketing,E006,Active,2023-03-08
+E046,Melissa Rivera,Engineering,E037,Active,2023-03-17
+E017,Thomas Taylor,Marketing,E008,Active,2024-08-04
+E009,Michael Rodriguez,IT,E003,Terminated,2018-02-12
+E004,Linda Williams,Engineering,E003,On Leave,2019-09-25
+E036,Emily Scott,Engineering,E001,On Leave,2024-12-03
+E030,Sandra Robinson,IT,E014,Terminated,2017-06-17
+E039,Joshua Hill,Sales,E030,On Leave,2024-10-27
+E041,Kenneth Green,Marketing,E007,On Leave,2020-09-10
+E010,Elizabeth Martinez,IT,E003,Terminated,2016-02-23
+E011,William Hernandez,IT,E002,Active,2019-01-10
+E033,Steven Allen,IT,E011,On Leave,2015-09-18
+E025,Matthew Harris,IT,E011,Terminated,2015-09-29
+E027,Anthony Clark,IT,E016,On Leave,2020-02-23
+E032,Ashley Young,Engineering,E002,Active,2022-01-14
+E021,Christopher Lee,HR,E003,On Leave,2023-03-06
+E023,Daniel Thompson,Finance,E009,On Leave,2018-08-21
+E003,David Johnson,HR,,On Leave,2016-02-24
+E001,John Smith,Engineering,,Active,2023-04-26
+E038,Donna Nguyen,Marketing,E008,Terminated,2016-10-09
+E031,Donald Walker,Legal,E005,Active,2023-06-23
+E037,Andrew Torres,Marketing,E035,On Leave,2018-10-25
+E018,Sarah Moore,Engineering,E008,Terminated,2018-02-12
+E019,Charles Jackson,Operations,E015,Active,2019-02-25
+E002,Maria Garcia,Marketing,,Active,2017-07-03
+E022,Nancy Perez,HR,E008,Terminated,2019-04-04
+E005,James Brown,Sales,E001,Active,2017-06-14
+E015,Joseph Anderson,Operations,E014,On Leave,2017-02-26
+E016,Jessica Thomas,Engineering,E012,Active,2022-06-01
+E008,Barbara Davis,Marketing,E005,Active,2023-07-06
+E040,Michelle Flores,HR,E017,On Leave,2025-03-27
+E034,Kimberly King,IT,E025,On Leave,2020-04-01
+E029,Mark Lewis,Marketing,E024,On Leave,2021-07-22
+E024,Lisa White,Finance,E002,Active,2024-01-11
+E042,Carol Adams,Finance,E039,Active,2019-03-12
+E043,Kevin Nelson,Sales,E011,On Leave,2018-08-20
+E026,Betty Sanchez,Operations,E007,Active,2022-05-08
+E020,Karen Martin,Finance,E012,On Leave,2017-12-29
+E013,Richard Gonzalez,Engineering,E008,Terminated,2015-11-19
+E045,Brian Hall,Finance,E020,Active,2017-09-13
+E047,George Campbell,Engineering,E032,On Leave,2023-08-03
